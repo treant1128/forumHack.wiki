@@ -1,7 +1,7 @@
 <opml version="1.1">
   <head>
     <title>FeedDemon Subscriptions</title>
-    <dateModified>Tue, 01 Sep 2015 07:03:30 GMT</dateModified>
+    <dateModified>Mon, 21 Sep 2015 13:05:35 GMT</dateModified>
   </head>
   <body>
     <outline text="Android Weekly Archive Feed" title="Android Weekly Archive Feed" type="rss" xmlUrl="http://us2.campaign-archive1.com/feed?u=887caf4f48db76fd91e20a06d&amp;id=4eb677ad19" htmlUrl="http://us2.campaign-archive.com/feed?u=887caf4f48db76fd91e20a06d&amp;id=4eb677ad19"/>
